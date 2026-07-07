@@ -1,0 +1,989 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Muhammad Shahzar Nasir | Data Analyst Portfolio</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Personal portfolio of Muhammad Shahzar Nasir, a Data Analyst and BSCS Graduate specializing in SQL, Power BI, Python, and Machine Learning. View project case studies, academic publications, and certifications.">
+  <meta name="keywords" content="Data Analyst, SQL, Power BI, Python, Machine Learning, Sapphire, Portfolio, Muhammad Shahzar Nasir, Data Scientist, Research Assistant, Lahore">
+  <meta name="author" content="Muhammad Shahzar Nasir">
+  
+  <!-- Open Graph / Social Media -->
+  <meta property="og:title" content="Muhammad Shahzar Nasir | Data Analyst Portfolio">
+  <meta property="og:description" content="Turning raw data into decisions businesses can act on. Specializing in SQL, Power BI, Python, and Machine Learning.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://shahzarjappa.github.io/M.-Shahzar-Nasir_Portfolio">
+  
+  <!-- Style Link -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Custom Cursor -->
+  <div class="custom-cursor" id="ui-custom-cursor">
+    <div class="cursor-dot" id="ui-cursor-dot"></div>
+    <div class="cursor-ring" id="ui-cursor-ring"></div>
+  </div>
+
+  <!-- Terminal / Boot Intro Overlay -->
+  <div id="intro-overlay" role="dialog" aria-modal="true" aria-label="Terminal intro sequence">
+    <div class="terminal-box">
+      <div class="terminal-line" id="term-line-1"></div>
+      <div class="terminal-line" id="term-line-2"></div>
+      <div class="terminal-line" id="term-line-3"></div>
+      <div class="terminal-line" id="term-line-4"></div>
+      <div class="terminal-line" id="term-line-5"></div>
+    </div>
+    <button class="intro-skip-btn" id="btn-skip-intro">SKIP_INTRO()</button>
+  </div>
+
+  <!-- Header Nav -->
+  <header class="header-nav">
+    <div class="container nav-container">
+      <a href="#" class="logo-mono" id="nav-logo">
+        SHAHZAR<span class="logo-dot"></span>NASIR
+      </a>
+      
+      <nav aria-label="Main Navigation">
+        <ul class="nav-links">
+          <li><a href="#about" id="nav-link-about">// 01 ABOUT</a></li>
+          <li><a href="#projects" id="nav-link-projects">// 02 PROJECTS</a></li>
+          <li><a href="#skills" id="nav-link-skills">// 03 SKILLS</a></li>
+          <li><a href="#experience" id="nav-link-experience">// 04 EXPERIENCE</a></li>
+          <li><a href="#publications" id="nav-link-publications">// 05 RESEARCH</a></li>
+        </ul>
+      </nav>
+      
+      <a href="#contact" class="nav-cta" id="nav-cta-contact">LET'S TALK</a>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero-sec" id="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="eyebrow">// DATA ANALYST & BSCS GRADUATE</span>
+        <div class="hero-title-group">
+          <h1>Muhammad <span class="text-gradient">Shahzar Nasir</span></h1>
+          <p>Turning raw data into decisions businesses can act on. Specializing in SQL, Power BI, Python, and Machine Learning to solve real-world industry problems.</p>
+        </div>
+        
+        <div class="hero-ctas">
+          <a href="#projects" class="btn-primary" id="btn-hero-projects">EXPLORE WORK</a>
+          <a href="#contact" class="btn-secondary" id="btn-hero-contact">GET IN TOUCH</a>
+        </div>
+      </div>
+      
+      <div class="hero-visual">
+        <div class="avatar-container" id="visual-avatar-wrapper">
+          <svg class="avatar-svg" viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
+            <defs>
+              <!-- Mask for portrait image clip to perfect circle -->
+              <clipPath id="avatar-clip">
+                <circle cx="100" cy="100" r="60" />
+              </clipPath>
+              <!-- Radial glow background -->
+              <radialGradient id="avatar-glow" cx="50%" cy="50%" r="50%">
+                <stop offset="0%" stop-color="#1b1c30" stop-opacity="1" />
+                <stop offset="100%" stop-color="#05070c" stop-opacity="0" />
+              </radialGradient>
+              <!-- Linear gradient for lines -->
+              <linearGradient id="avatar-line-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+                <stop offset="0%" stop-color="#8b5cf6" />
+                <stop offset="100%" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+            
+            <!-- Glow background circle -->
+            <circle cx="100" cy="100" r="75" fill="url(#avatar-glow)" />
+            
+            <!-- Hairline border frame -->
+            <circle cx="100" cy="100" r="60" fill="none" stroke="url(#avatar-line-grad)" stroke-width="1.5" />
+            
+            <!-- Abstract vector line-art portrait -->
+            <g clip-path="url(#avatar-clip)">
+              <!-- Minimalist shoulders -->
+              <path d="M 60 170 C 60 145, 140 145, 140 170" fill="none" stroke="url(#avatar-line-grad)" stroke-width="2" />
+              <!-- Neck -->
+              <path d="M 92 145 L 92 130 L 108 130 L 108 145" fill="none" stroke="url(#avatar-line-grad)" stroke-width="2" />
+              <!-- Head shape / outline -->
+              <path d="M 85 90 C 85 75, 115 75, 115 90 C 115 110, 115 130, 100 132 C 85 130, 85 110, 85 90 Z" fill="#0b0e1a" stroke="url(#avatar-line-grad)" stroke-width="2" />
+              <!-- Hair (monochrome geometric shape) -->
+              <path d="M 83 90 C 83 70, 117 70, 117 90 L 115 80 L 100 76 L 85 80 Z" fill="url(#avatar-line-grad)" />
+              <!-- Minimalist Glasses -->
+              <rect x="88" y="93" width="10" height="7" rx="1" fill="none" stroke="#f3f3f0" stroke-width="1.5" />
+              <rect x="102" y="93" width="10" height="7" rx="1" fill="none" stroke="#f3f3f0" stroke-width="1.5" />
+              <line x1="98" y1="96" x2="102" y2="96" stroke="#f3f3f0" stroke-width="1.5" />
+              <!-- Mouth (straight minimal line) -->
+              <line x1="96" y1="116" x2="104" y2="116" stroke="#f3f3f0" stroke-width="1.5" />
+            </g>
+            
+            <!-- Scatter-plot Dot Halo Motif (will animate in script.js) -->
+            <g id="avatar-halo-group">
+              <!-- Halo points positioned at varied polar offsets outside the boundary r=60 -->
+              <circle class="avatar-halo-dot" cx="100" cy="25" r="2.5" fill="#06b6d4" opacity="0.8" style="--hover-dx: 4px; --hover-dy: -10px;" />
+              <circle class="avatar-halo-dot" cx="160" cy="65" r="1.5" fill="#8b5cf6" opacity="0.5" style="--hover-dx: 12px; --hover-dy: -4px;" />
+              <circle class="avatar-halo-dot" cx="165" cy="115" r="2" fill="#06b6d4" opacity="0.6" style="--hover-dx: 15px; --hover-dy: 6px;" />
+              <circle class="avatar-halo-dot" cx="130" cy="165" r="3" fill="#8b5cf6" opacity="0.4" style="--hover-dx: 6px; --hover-dy: 12px;" />
+              <circle class="avatar-halo-dot" cx="70" cy="165" r="1.5" fill="#06b6d4" opacity="0.5" style="--hover-dx: -8px; --hover-dy: 8px;" />
+              <circle class="avatar-halo-dot" cx="35" cy="115" r="2.5" fill="#8b5cf6" opacity="0.7" style="--hover-dx: -14px; --hover-dy: 2px;" />
+              <circle class="avatar-halo-dot" cx="40" cy="60" r="2" fill="#06b6d4" opacity="0.6" style="--hover-dx: -10px; --hover-dy: -8px;" />
+              <circle class="avatar-halo-dot" cx="138" cy="38" r="2" fill="#8b5cf6" opacity="0.7" style="--hover-dx: 9px; --hover-dy: -9px;" />
+              <circle class="avatar-halo-dot" cx="62" cy="38" r="1.5" fill="#06b6d4" opacity="0.5" style="--hover-dx: -9px; --hover-dy: -9px;" />
+              <circle class="avatar-halo-dot" cx="172" cy="90" r="1" fill="#8b5cf6" opacity="0.3" style="--hover-dx: 18px; --hover-dy: 0px;" />
+              <circle class="avatar-halo-dot" cx="28" cy="90" r="2.2" fill="#06b6d4" opacity="0.8" style="--hover-dx: -18px; --hover-dy: 0px;" />
+            </g>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="section-wrapper reveal" id="about">
+    <div class="container section-grid">
+      <div class="section-label">
+        <span class="eyebrow">// 01 ABOUT ME</span>
+        <h2>The <span class="text-gradient">Profile</span></h2>
+      </div>
+      
+      <div class="about-content">
+        <p class="about-text-lead">
+          I am a fresh Computer Science graduate and Data Analyst passionate about translating raw, messy datasets into structured, actionable business intelligence.
+        </p>
+        <p class="about-text-body">
+          Throughout my academic career and hands-on projects, I have specialized in building robust end-to-end data pipelines, developing predictive machine learning models, and delivering high-impact dashboards. I bridge the gap between complex statistical outputs and non-technical stakeholders, ensuring that data is kept clean, accurate, and easy to interpret.
+        </p>
+        
+        <!-- Key Stats / Metrics -->
+        <div class="about-stats" id="about-stats-container">
+          <div class="stat-item">
+            <span class="stat-num" id="stat-records" data-target="770000">0</span>
+            <span class="stat-label">Records Analyzed</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-revenue" data-prefix="$" data-target="9.7" data-suffix="M">0</span>
+            <span class="stat-label">Revenue Modeled</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-accuracy" data-target="73.8" data-suffix="%">0</span>
+            <span class="stat-label">Model Accuracy</span>
+          </div>
+          <div class="stat-item">
+            <span class="stat-num" id="stat-events" data-target="11">0</span>
+            <span class="stat-label">Events Directed</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider-h"></div></div>
+
+  <!-- Projects Section -->
+  <section class="section-wrapper reveal" id="projects">
+    <div class="container section-grid">
+      <div class="section-label">
+        <span class="eyebrow">// 02 CASE STUDIES</span>
+        <h2>Selected <span class="text-gradient">Works</span></h2>
+      </div>
+      
+      <div class="projects-content">
+        <span class="eyebrow">FEATURED SHIFT</span>
+        <!-- Featured Project (Sapphire AI) with 3D wrapper -->
+        <div class="card-3d-wrapper">
+          <article class="featured-card" id="project-featured-sapphire">
+            <div class="featured-details">
+              <div>
+                <ul class="project-tags">
+                  <li>PYTHON</li>
+                  <li>MACHINE LEARNING</li>
+                  <li>BUSINESS ANALYTICS</li>
+                </ul>
+                <h3 class="featured-title">AI Size Prediction Solution for Sapphire</h3>
+                
+                <div class="project-problem-solution">
+                  <div class="p-s-item">
+                    <h4>The Problem</h4>
+                    <p>Customers ordering the incorrect sizes online drives sizing-related return rates to 30–40% across the retail industry. This significantly increases logistics costs, returns processing times, and impacts user satisfaction.</p>
+                  </div>
+                  <div class="p-s-item">
+                    <h4>The Solution</h4>
+                    <p>Designed and trained a size-prediction machine learning model. By prompting key customer indicators before purchase, the system recommends the most accurate size option, intercepting returns at the checkout phase.</p>
+                  </div>
+                </div>
+              </div>
+              
+              <div class="featured-impact">
+                <div class="impact-metric">
+                  <span class="metric-num">30-40%</span>
+                  <span class="metric-label">Projected Return Cut</span>
+                </div>
+                <div class="impact-metric">
+                  <span class="metric-num">S/M/L/XL</span>
+                  <span class="metric-label">Precision Matching</span>
+                </div>
+              </div>
+            </div>
+            
+            <!-- Visualizer 1: Sapphire Scan Animation -->
+            <div class="featured-visualizer" id="vis-sapphire">
+              <div class="scanner-beam"></div>
+              <div class="size-scan-box">
+                <div class="scan-title">
+                  <span class="mono">SAPPHIRE_MODEL.PY</span>
+                  <span class="scan-badge">ACTIVE</span>
+                </div>
+                <div class="size-options">
+                  <div class="size-btn" id="size-s">S</div>
+                  <div class="size-btn" id="size-m">M</div>
+                  <div class="size-btn" id="size-l">L</div>
+                  <div class="size-btn" id="size-xl">XL</div>
+                </div>
+                <div class="confidence-bar-container">
+                  <div class="confidence-labels">
+                    <span>CONFIDENCE</span>
+                    <span class="mono" id="confidence-pct">0%</span>
+                  </div>
+                  <div class="confidence-track">
+                    <div class="confidence-fill" id="confidence-bar"></div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="divider-h" style="margin: 3rem 0;"></div>
+        <span class="eyebrow">PORTFOLIO GRID</span>
+        
+        <!-- Other Projects Grid -->
+        <div class="projects-grid">
+          
+          <!-- Project 2: Supply Chain Risk -->
+          <div class="card-3d-wrapper">
+            <article class="project-card" id="project-card-supply">
+              <div class="card-visualizer" id="vis-supply">
+                <div class="dial-container">
+                  <svg class="dial-svg" viewBox="0 0 140 140">
+                    <defs>
+                      <linearGradient id="cyan-violet-grad" x1="0%" y1="100%" x2="100%" y2="0%">
+                        <stop offset="0%" stop-color="#8b5cf6" />
+                        <stop offset="100%" stop-color="#06b6d4" />
+                      </linearGradient>
+                    </defs>
+                    <circle class="dial-track" cx="70" cy="70" r="60" />
+                    <circle class="dial-fill" id="supply-dial" cx="70" cy="70" r="60" />
+                  </svg>
+                  <div class="dial-info">
+                    <span class="dial-num" id="supply-dial-val">0%</span>
+                    <span class="dial-lbl">ACCURACY</span>
+                  </div>
+                </div>
+                <div class="supply-risk-indicators">
+                  <div class="risk-ind-item"><span class="risk-ind-dot" id="ind-weather"></span> WEATHER</div>
+                  <div class="risk-ind-item"><span class="risk-ind-dot" id="ind-port"></span> PORT</div>
+                </div>
+              </div>
+              <div class="card-details">
+                <div>
+                  <ul class="project-tags">
+                    <li>PYTHON</li>
+                    <li>SCIKIT-LEARN</li>
+                    <li>POWER BI</li>
+                  </ul>
+                  <h3>Predictive Supply Chain Risk Model</h3>
+                  <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Analyzed 32,000+ shipment records and a 1,000-record supplier reliability dataset to predict and flag high-risk delivery delays dynamically.</p>
+                  
+                  <div class="project-problem-solution">
+                    <div class="p-s-item">
+                      <h4 style="font-size: 0.7rem;">Problem</h4>
+                      <p style="font-size: 0.85rem;">Supply chain teams were reacting to shipment delays post-occurrence, with no early warning indicators.</p>
+                    </div>
+                    <div class="p-s-item">
+                      <h4 style="font-size: 0.7rem;">Solution</h4>
+                      <p style="font-size: 0.85rem;">Created a Random Forest risk model scoring shipments 0-100%, identifying weather and port congestion as major delay drivers.</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="featured-impact" style="margin-top: 1.5rem; padding-top: 1rem;">
+                  <div class="impact-metric">
+                    <span class="metric-num" style="font-size: 1.4rem;">73.8%</span>
+                    <span class="metric-label" style="font-size: 0.65rem;">Model Accuracy</span>
+                  </div>
+                  <div class="impact-metric">
+                    <span class="metric-num" style="font-size: 1.4rem;">32,000+</span>
+                    <span class="metric-label" style="font-size: 0.65rem;">Shipments Scored</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 3: Retail Analytics -->
+          <div class="card-3d-wrapper">
+            <article class="project-card" id="project-card-retail">
+              <div class="card-visualizer" id="vis-retail">
+                <div class="retail-bars-container">
+                  <div class="retail-bar-wrapper">
+                    <span class="retail-bar-val" id="retail-val-1">$9.7M</span>
+                    <div class="retail-bar" id="retail-bar-1" data-height-target="95%"></div>
+                  </div>
+                  <div class="retail-bar-wrapper">
+                    <span class="retail-bar-val" id="retail-val-2">540K</span>
+                    <div class="retail-bar" id="retail-bar-2" data-height-target="75%"></div>
+                  </div>
+                  <div class="retail-bar-wrapper">
+                    <span class="retail-bar-val" id="retail-val-3">38</span>
+                    <div class="retail-bar" id="retail-bar-3" data-height-target="50%"></div>
+                  </div>
+                </div>
+              </div>
+              <div class="card-details">
+                <div>
+                  <ul class="project-tags">
+                    <li>PYTHON</li>
+                    <li>EXCEL</li>
+                    <li>POWER BI</li>
+                  </ul>
+                  <h3>Online Retail Analytics Dashboard</h3>
+                  <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Developed an end-to-end data pipeline cleaning and compiling retail transactional statistics into an interactive visual dashboard.</p>
+                  
+                  <div class="project-problem-solution">
+                    <div class="p-s-item">
+                      <h4 style="font-size: 0.7rem;">Problem</h4>
+                      <p style="font-size: 0.85rem;">Fragmented transactional data made identifying revenue drivers and refund liabilities difficult.</p>
+                    </div>
+                    <div class="p-s-item">
+                      <h4 style="font-size: 0.7rem;">Solution</h4>
+                      <p style="font-size: 0.85rem;">Created Python ETL scripts to transform data and built a dashboard highlighting top performance indicators.</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="featured-impact" style="margin-top: 1.5rem; padding-top: 1rem;">
+                  <div class="impact-metric">
+                    <span class="metric-num" style="font-size: 1.4rem;">$9.7M</span>
+                    <span class="metric-label" style="font-size: 0.65rem;">Total Revenue</span>
+                  </div>
+                  <div class="impact-metric">
+                    <span class="metric-num" style="font-size: 1.4rem;">38</span>
+                    <span class="metric-label" style="font-size: 0.65rem;">Countries Tracked</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 4: Car Price Regression -->
+          <div class="card-3d-wrapper">
+            <article class="project-card" id="project-card-car">
+              <div class="card-visualizer" id="vis-car">
+                <div class="scatter-container" id="car-scatter">
+                  <div class="scatter-line" id="car-line"></div>
+                  <!-- Dots generated inside javascript -->
+                </div>
+              </div>
+              <div class="card-details">
+                <div>
+                  <ul class="project-tags">
+                    <li>PYTHON</li>
+                    <li>SCIKIT-LEARN</li>
+                    <li>PANDAS</li>
+                  </ul>
+                  <h3>Car Price Prediction — ML Research</h3>
+                  <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Engineered a predictive regression model incorporating feature transformations to estimate fair market value for vehicle listings.</p>
+                  
+                  <div class="project-problem-solution">
+                    <div class="p-s-item">
+                      <h4 style="font-size: 0.7rem;">Problem</h4>
+                      <p style="font-size: 0.85rem;">Manual valuation of vehicle listings leads to inconsistencies and highly inefficient processing times.</p>
+                    </div>
+                    <div class="p-s-item">
+                      <h4 style="font-size: 0.7rem;">Solution</h4>
+                      <p style="font-size: 0.85rem;">Modeled a regression pipeline evaluating mileage, vehicle age, model categories, and related indicators.</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="featured-impact" style="margin-top: 1.5rem; padding-top: 1rem;">
+                  <div class="impact-metric">
+                    <span class="metric-num" style="font-size: 1.4rem;">4</span>
+                    <span class="metric-label" style="font-size: 0.65rem;">Core Features</span>
+                  </div>
+                  <div class="impact-metric">
+                    <span class="metric-num" style="font-size: 1.4rem;">Regression</span>
+                    <span class="metric-label" style="font-size: 0.65rem;">Pipeline Type</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Project 5: COVID-19 Mortality -->
+          <div class="card-3d-wrapper">
+            <article class="project-card" id="project-card-covid">
+              <div class="card-visualizer" id="vis-covid">
+                <div class="covid-chart-container">
+                  <div class="covid-chart-row">
+                    <span class="covid-row-label">0-20</span>
+                    <div class="covid-row-track"><div class="covid-row-fill" id="covid-fill-1" data-width-target="20%"></div></div>
+                  </div>
+                  <div class="covid-chart-row">
+                    <span class="covid-row-label">21-60</span>
+                    <div class="covid-row-track"><div class="covid-row-fill" id="covid-fill-2" data-width-target="45%"></div></div>
+                  </div>
+                  <div class="covid-chart-row">
+                    <span class="covid-row-label">61-80</span>
+                    <div class="covid-row-track"><div class="covid-row-fill highlighted" id="covid-fill-3" data-width-target="90%"></div></div>
+                  </div>
+                </div>
+              </div>
+              <div class="card-details">
+                <div>
+                  <ul class="project-tags">
+                    <li>POWER BI</li>
+                    <li>ETL</li>
+                    <li>DATA SCIENCE</li>
+                  </ul>
+                  <h3>COVID-19 Mortality Research Dashboard</h3>
+                  <p style="font-size: 0.9rem; margin-bottom: 1.5rem;">Compiled an extensive ETL pipeline on clinical patient records to trace mortality indicators across various demographics.</p>
+                  
+                  <div class="project-problem-solution">
+                    <div class="p-s-item">
+                      <h4 style="font-size: 0.7rem;">Problem</h4>
+                      <p style="font-size: 0.85rem;">Raw patient details were difficult to interpret, hiding vital risk vectors from epidemiologists.</p>
+                    </div>
+                    <div class="p-s-item">
+                      <h4 style="font-size: 0.7rem;">Solution</h4>
+                      <p style="font-size: 0.85rem;">Synthesized a 198,000+ record dataset to highlight fatal clusters, age bands, and co-morbidities.</p>
+                    </div>
+                  </div>
+                </div>
+                
+                <div class="featured-impact" style="margin-top: 1.5rem; padding-top: 1rem;">
+                  <div class="impact-metric">
+                    <span class="metric-num" style="font-size: 1.4rem;">198,000+</span>
+                    <span class="metric-label" style="font-size: 0.65rem;">Patients Modeled</span>
+                  </div>
+                  <div class="impact-metric">
+                    <span class="metric-num" style="font-size: 1.4rem;">14.69%</span>
+                    <span class="metric-label" style="font-size: 0.65rem;">Fatal Rate Found</span>
+                  </div>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider-h"></div></div>
+
+  <!-- Skills Section -->
+  <section class="section-wrapper reveal" id="skills">
+    <div class="container section-grid">
+      <div class="section-label">
+        <span class="eyebrow">// 03 TOOLSET</span>
+        <h2>Technical <span class="text-gradient">Stack</span></h2>
+      </div>
+      
+      <div class="skills-content">
+        <div class="skills-grid">
+          
+          <!-- Category 1 -->
+          <div class="card-3d-wrapper">
+            <div class="skills-category">
+              <h3>SQL & DATABASES <span class="mono">[01]</span></h3>
+              <ul class="skills-list">
+                <li class="skill-row">
+                  <span class="skill-name">Structured Queries (SQL)</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Database Joins & Aggregations</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Query Optimization</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Large Dataset Manipulation</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot"></span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Category 2 -->
+          <div class="card-3d-wrapper">
+            <div class="skills-category">
+              <h3>DATA VISUALIZATION <span class="mono">[02]</span></h3>
+              <ul class="skills-list">
+                <li class="skill-row">
+                  <span class="skill-name">Power BI (Dashboards, KPIs)</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">ETL Pipeline Design</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Data Storytelling</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Interactive Reporting</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Category 3 -->
+          <div class="card-3d-wrapper">
+            <div class="skills-category">
+              <h3>PROGRAMMING & MODELING <span class="mono">[03]</span></h3>
+              <ul class="skills-list">
+                <li class="skill-row">
+                  <span class="skill-name">Python (Pandas, NumPy)</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Machine Learning (Scikit-Learn)</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Feature Engineering</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Statistical Analysis</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot"></span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Category 4 -->
+          <div class="card-3d-wrapper">
+            <div class="skills-category">
+              <h3>PLATFORMS & WORKFLOWS <span class="mono">[04]</span></h3>
+              <ul class="skills-list">
+                <li class="skill-row">
+                  <span class="skill-name">Microsoft Excel</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Google Cloud Platform</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot"></span><span class="skill-dot"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Agile Project Workflows</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot"></span></div>
+                </li>
+                <li class="skill-row">
+                  <span class="skill-name">Academic Research Writing</span>
+                  <div class="skill-dots"><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span><span class="skill-dot active"></span></div>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider-h"></div></div>
+
+  <!-- Experience Section -->
+  <section class="section-wrapper reveal" id="experience">
+    <div class="container section-grid">
+      <div class="section-label">
+        <span class="eyebrow">// 04 HISTORY</span>
+        <h2>Experience</h2>
+      </div>
+      
+      <div class="experience-content">
+        <div class="timeline">
+          
+          <!-- Experience 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header">
+              <div class="timeline-title-company">
+                <h3 class="timeline-company">Sapphire Retail Limited (SRL)</h3>
+                <span class="timeline-role">Project Trainee</span>
+              </div>
+              <div class="timeline-date-loc">
+                <span>Jul 2025 – Present</span>
+                <span>Lahore, Pakistan</span>
+              </div>
+            </div>
+            <ul class="timeline-details">
+              <li>Designed and built an AI-based size-prediction model countering size-related retail returns (which average 30–40% industry-wide).</li>
+              <li>Engineered clean decision pathways to recommend sizing accurately to remote web buyers before transactional checkout.</li>
+              <li>Projected to reduce logistics costs, decrease item processing times, and improve general customer satisfaction metrics.</li>
+            </ul>
+          </div>
+
+          <!-- Experience 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header">
+              <div class="timeline-title-company">
+                <h3 class="timeline-company">Inter-Services Public Relations (ISPR)</h3>
+                <span class="timeline-role">Media & Research Intern</span>
+              </div>
+              <div class="timeline-date-loc">
+                <span>Jul 2025 – Aug 2025</span>
+                <span>Rawalpindi, Pakistan</span>
+              </div>
+            </div>
+            <ul class="timeline-details">
+              <li>Assisted in qualitative evaluations regarding public national defense landscapes, producing structured briefings.</li>
+              <li>Compiled multi-source data streams to evaluate social media trends, tracking digital sentiment variables.</li>
+              <li>Converted statistical findings into Excel tables, summarizing key conclusions for non-technical leadership teams.</li>
+              <li>Handled multiple high-priority research pipelines concurrently in a fast-paced environment.</li>
+            </ul>
+          </div>
+
+          <!-- Experience 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header">
+              <div class="timeline-title-company">
+                <h3 class="timeline-company">Superior Research Society</h3>
+                <span class="timeline-role">General Secretary (Feb 2026 – Present)<br>Event Head (Oct 2025 – Oct 2026)</span>
+              </div>
+              <div class="timeline-date-loc">
+                <span>Oct 2025 – Present</span>
+                <span>Lahore, Pakistan</span>
+              </div>
+            </div>
+            <ul class="timeline-details">
+              <li>Structured day-to-day operations, coordinating scheduled research panels and member messaging systems.</li>
+              <li>Organized 11+ professional workshops involving 1,500+ attendees, translating complex themes (e.g. Agentic AI, healthcare neural networks) for public audiences.</li>
+              <li>Cultivated institutional relationships with Deepvision.ai, Transsion Holdings, and Tech Solutions Pakistan.</li>
+              <li>Directed student innovation hackathons targeting United Nations Sustainable Development Goals (SDGs 4, 9, 17).</li>
+            </ul>
+          </div>
+
+          <!-- Experience 4 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header">
+              <div class="timeline-title-company">
+                <h3 class="timeline-company">The Superior University</h3>
+                <span class="timeline-role">Student Voice Leader (SVL)</span>
+              </div>
+              <div class="timeline-date-loc">
+                <span>Sept 2022 – Sept 2026</span>
+                <span>Lahore, Pakistan</span>
+              </div>
+            </div>
+            <ul class="timeline-details">
+              <li>Resolved academic questions and operational disputes for student bodies, maintaining structured Excel databases.</li>
+              <li>Analyzed class performance scores across 200+ students, compiling statistics to optimize department curriculum policies.</li>
+            </ul>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider-h"></div></div>
+
+  <!-- Publications Section -->
+  <section class="section-wrapper reveal" id="publications">
+    <div class="container section-grid">
+      <div class="section-label">
+        <span class="eyebrow">// 05 ACADEMIA</span>
+        <h2>Publications</h2>
+      </div>
+      
+      <div class="publications-content">
+        <div class="publications-list">
+          
+          <!-- Publication 1 with 3D Wrapper -->
+          <div class="card-3d-wrapper">
+            <article class="pub-item">
+              <div class="pub-meta">
+                <span class="pub-journal">Annual Methodological Archive Research Review, Vol. 4, No. 5</span>
+                <span class="pub-role-badge">CO-AUTHOR</span>
+              </div>
+              <h3 class="pub-title">DCNN and ResNet50-based Novel AI Framework for Automated Segmentation of Accurate Brain Tumor Diagnosis and Classification</h3>
+              <p class="pub-desc">Proposed a hybrid deep neural network pipeline integrating custom DCNN, ResNet50 layers, and Vision Transformers to automate tumor segmentation and classification from magnetic resonance imaging (MRI) scans.</p>
+              <div class="pub-problem-solution">
+                <div class="p-s-item">
+                  <h4>Problem</h4>
+                  <p>Manual MRI evaluation is highly time-consuming, prone to human fatigue, and exhibits significant inter-observer variability.</p>
+                </div>
+                <div class="p-s-item">
+                  <h4>Solution</h4>
+                  <p>Automated classification of gliomas, meningiomas, and pituitary tumors with a localized segmented CNN model.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+          <!-- Publication 2 with 3D Wrapper -->
+          <div class="card-3d-wrapper">
+            <article class="pub-item">
+              <div class="pub-meta">
+                <span class="pub-journal">Spectrum of Engineering Sciences, Vol. 2, No. 3 | ISSN: 3007-3138</span>
+                <span class="pub-role-badge">LEAD AUTHOR</span>
+              </div>
+              <h3 class="pub-title">Ethical Aspects in Cyber Security: Data Integrity and Protection</h3>
+              <p class="pub-desc">Conducted a comprehensive review of ethical machine learning governance standards, analyzing international privacy frameworks (e.g. GDPR) to prescribe robust safeguards protecting dataset integrity.</p>
+              <div class="pub-problem-solution">
+                <div class="p-s-item">
+                  <h4>Problem</h4>
+                  <p>Rising dependency on automation exposes pipelines to systemic data leaks, model biases, and regulatory violations.</p>
+                </div>
+                <div class="p-s-item">
+                  <h4>Solution</h4>
+                  <p>Recommended actionable, privacy-preserving governance protocols aligned with ethical security standards.</p>
+                </div>
+              </div>
+            </article>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="container"><div class="divider-h"></div></div>
+
+  <!-- Education & Certifications Section -->
+  <section class="section-wrapper reveal" id="education">
+    <div class="container section-grid">
+      <div class="section-label">
+        <span class="eyebrow">// 06 DEGREES & CERTS</span>
+        <h2>Credentials</h2>
+      </div>
+      
+      <div class="education-content">
+        <!-- Education block -->
+        <span class="eyebrow" style="margin-bottom: 1.5rem;">EDUCATION</span>
+        <div class="timeline" style="margin-bottom: 4rem;">
+          
+          <div class="timeline-item" style="margin-bottom: 2rem;">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header" style="margin-bottom: 0.5rem;">
+              <div class="timeline-title-company">
+                <h3 class="timeline-company" style="font-size: 1.15rem;">The Superior University</h3>
+                <span class="timeline-role">Bachelor of Science in Computer Science (BSCS)</span>
+              </div>
+              <div class="timeline-date-loc">
+                <span>Oct 2022 – Jun 2026</span>
+              </div>
+            </div>
+            <p style="font-size: 0.9rem; color: var(--muted-color);">
+              <strong>Relevant Coursework:</strong> Artificial Intelligence, Machine Learning, Data Science, Applied Mathematics, Statistics, Digital Image Processing, Database Management.
+            </p>
+          </div>
+
+          <div class="timeline-item" style="margin-bottom: 2rem;">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header" style="margin-bottom: 0.2rem;">
+              <div class="timeline-title-company">
+                <h3 class="timeline-company" style="font-size: 1.15rem;">KIPS College</h3>
+                <span class="timeline-role">FSc, Pre-Engineering</span>
+              </div>
+              <div class="timeline-date-loc">
+                <span>Aug 2019 – Jan 2021</span>
+              </div>
+            </div>
+          </div>
+
+          <div class="timeline-item" style="margin-bottom: 0;">
+            <div class="timeline-dot"></div>
+            <div class="timeline-header" style="margin-bottom: 0.2rem;">
+              <div class="timeline-title-company">
+                <h3 class="timeline-company" style="font-size: 1.15rem;">The Educators</h3>
+                <span class="timeline-role">Matric, Pre-Engineering</span>
+              </div>
+              <div class="timeline-date-loc">
+                <span>Aug 2017 – Feb 2019</span>
+              </div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Certifications -->
+        <span class="eyebrow" style="margin-bottom: 1.5rem;">CERTIFICATIONS</span>
+        <div class="certifications-grid">
+          
+          <div class="card-3d-wrapper">
+            <div class="cert-card">
+              <span class="cert-org">GOOGLE CLOUD</span>
+              <span class="cert-title">Foundational Data, ML, and AI</span>
+            </div>
+          </div>
+
+          <div class="card-3d-wrapper">
+            <div class="cert-card">
+              <span class="cert-org">GOOGLE CLOUD</span>
+              <span class="cert-title">Prompt Design in Vertex AI</span>
+            </div>
+          </div>
+
+          <div class="card-3d-wrapper">
+            <div class="cert-card">
+              <span class="cert-org">GOOGLE</span>
+              <span class="cert-title">Google Data Analytics Professional Certificate</span>
+            </div>
+          </div>
+
+          <div class="card-3d-wrapper">
+            <div class="cert-card">
+              <span class="cert-org">SOLOLEARN</span>
+              <span class="cert-title">Sololearn SQL Certification</span>
+            </div>
+          </div>
+
+          <div class="card-3d-wrapper">
+            <div class="cert-card">
+              <span class="cert-org">MICROSOFT</span>
+              <span class="cert-title">Optimizing Your Work with Microsoft 365</span>
+            </div>
+          </div>
+
+          <div class="card-3d-wrapper">
+            <div class="cert-card">
+              <span class="cert-org">ADMINISTRATIVE</span>
+              <span class="cert-title">Administrative Professional Foundations</span>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer / Contact Section -->
+  <footer class="footer-sec" id="contact">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-content">
+          <span class="eyebrow">// GET IN TOUCH</span>
+          <h2>Let's build something <span class="text-gradient">numbers-driven</span>.</h2>
+          <p>Open to Junior Data Analyst, Data Scientist, or Research roles. Let's connect to discuss how I can help streamline your analytics pipelines and modeling goals.</p>
+          
+          <div class="footer-contact-links">
+            <div class="contact-link-item">
+              <span class="contact-lbl">EMAIL</span>
+              <a href="mailto:jappashehzar@gmail.com" class="contact-val" id="contact-email">jappashehzar@gmail.com</a>
+            </div>
+            <div class="contact-link-item">
+              <span class="contact-lbl">LINKEDIN</span>
+              <a href="https://linkedin.com/in/muhammadshahzar-nasir-208174249" target="_blank" rel="noopener noreferrer" class="contact-val" id="contact-linkedin">linkedin.com/in/muhammadshahzar-nasir</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-grid-nav" style="display: flex; gap: 4rem;">
+          <div class="footer-nav-col">
+            <h3 class="mono" style="font-size: 0.8rem; color: var(--muted-color); text-transform: uppercase; margin-bottom: 1.5rem;">SECTIONS</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem;">
+              <li><a href="#hero" id="foot-link-home" style="font-size: 0.95rem; color: var(--muted-color);">Home</a></li>
+              <li><a href="#about" id="foot-link-about" style="font-size: 0.95rem; color: var(--muted-color);">About</a></li>
+              <li><a href="#projects" id="foot-link-projects" style="font-size: 0.95rem; color: var(--muted-color);">Projects</a></li>
+              <li><a href="#skills" id="foot-link-skills" style="font-size: 0.95rem; color: var(--muted-color);">Skills</a></li>
+              <li><a href="#experience" id="foot-link-experience" style="font-size: 0.95rem; color: var(--muted-color);">Experience</a></li>
+              <li><a href="#publications" id="foot-link-publications" style="font-size: 0.95rem; color: var(--muted-color);">Publications</a></li>
+            </ul>
+          </div>
+          <div class="footer-nav-col">
+            <h3 class="mono" style="font-size: 0.8rem; color: var(--muted-color); text-transform: uppercase; margin-bottom: 1.5rem;">PORTFOLIOS</h3>
+            <ul style="list-style: none; display: flex; flex-direction: column; gap: 0.75rem;">
+              <li><a href="https://shahzarjappa.github.io/M.-Shahzar-Nasir_Portfolio" target="_blank" rel="noopener noreferrer" id="foot-link-portfolio-main" style="font-size: 0.95rem; color: var(--muted-color);">GitHub Page</a></li>
+              <li><a href="https://github.com/shahzarjappa" target="_blank" rel="noopener noreferrer" id="foot-link-github" style="font-size: 0.95rem; color: var(--muted-color);">GitHub Profile</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <span class="copyright">&copy; 2026 M. Shahzar Nasir. All rights reserved.</span>
+        <a href="#hero" class="back-to-top" id="btn-back-to-top">BACK TO TOP ↑</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Floating Chatbot Widget -->
+  <div class="chatbot-widget" id="chatbot-widget">
+    <!-- Trigger Floating Action Button (FAB) -->
+    <button class="chatbot-fab" id="chatbot-fab" aria-label="Open Chatbot Assistant">
+      <svg class="chatbot-fab-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"></path>
+      </svg>
+      <span class="chatbot-fab-pulse"></span>
+    </button>
+
+    <!-- Chat Window Container -->
+    <div class="chatbot-window" id="chatbot-window" aria-hidden="true">
+      <!-- Chat Header -->
+      <div class="chatbot-header">
+        <div class="chatbot-header-info">
+          <div class="chatbot-avatar-status">
+            <span class="chatbot-status-dot"></span>
+          </div>
+          <div>
+            <h3 class="chatbot-title">Shahzar's Assistant</h3>
+            <span class="chatbot-status-lbl">AI Agent • Online</span>
+          </div>
+        </div>
+        <button class="chatbot-close-btn" id="chatbot-close-btn" aria-label="Close Chatbot">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+
+      <!-- Chat Messages Container -->
+      <div class="chatbot-messages" id="chatbot-messages">
+        <div class="chatbot-message bot-msg">
+          <div class="message-bubble">
+            Hello! I am Shahzar's AI Assistant. Ask me anything about his qualifications, projects, or research!
+          </div>
+        </div>
+      </div>
+
+      <!-- Suggested Reply Chips -->
+      <div class="chatbot-chips">
+        <button class="chatbot-chip" data-query="What are your core skills?">Core Skills</button>
+        <button class="chatbot-chip" data-query="Tell me about the Sapphire AI project.">Sapphire Project</button>
+        <button class="chatbot-chip" data-query="What is your work experience?">Experience</button>
+        <button class="chatbot-chip" data-query="How can I contact you?">Contact</button>
+      </div>
+
+      <!-- Input Area -->
+      <form class="chatbot-input-form" id="chatbot-input-form">
+        <input type="text" class="chatbot-input" id="chatbot-input" placeholder="Type a message..." aria-label="Type message to Shahzar's assistant">
+        <button type="submit" class="chatbot-send-btn" id="chatbot-send-btn" aria-label="Send Message">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"></line>
+            <polygon points="22 2 15 22 11 13 2 9 22 2"></polygon>
+          </svg>
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Script Link -->
+  <script src="script.js"></script>
+</body>
+</html>
